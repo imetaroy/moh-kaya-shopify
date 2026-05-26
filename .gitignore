@@ -1,0 +1,5 @@
+.DS_Store
+.system_generated/
+scratch/
+*.py
+*.log

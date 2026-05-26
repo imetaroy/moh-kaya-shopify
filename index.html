@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moh Kaya | Premium Artisanal Southeast Asian Kaya Jam</title>
+  <meta name="description" content="Indulge in our slow-cooked, 10-hour double-boiled artisanal Kaya Jam. Made with 100% natural organic ingredients, fresh coconut milk, and fragrant pandan.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- --- Header / Navigation --- -->
+  <header id="site-header">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo" id="nav-logo">
+        <img src="assets/brand_logo.png" alt="Moh Kaya Logo" style="height: 44px; width: auto; object-fit: contain;">
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#heritage">Our Heritage</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#toast-game">Interactive Spreader</a></li>
+        <li><a href="#showcase">Shop Flavors</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button class="cart-icon-btn" id="cart-trigger" aria-label="Shopping Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count" id="header-cart-count">0</span>
+        </button>
+        <a href="#showcase" class="luxury-btn primary" style="padding: 10px 24px; font-size: 0.8rem;">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24">
+            <path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/>
+          </svg>
+          Artisanal & Slow-Cooked
+        </div>
+        <h1 class="hero-title">
+          Southeast Asia's Finest <span>Kaya Jam</span>, Reimagined.
+        </h1>
+        <p class="hero-desc">
+          Double-boiled slowly for 10 hours using fresh pandan extract, pure organic eggs, and creamy coconut milk. No artificial preservatives. Just pure heritage in a jar.
+        </p>
+        <div class="hero-btns">
+          <a href="#showcase" class="luxury-btn primary">Shop the Collection</a>
+          <a href="#toast-game" class="luxury-btn secondary">Try Interactive Spread</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal reveal-delay-1">
+        <div class="hero-decor-circle"></div>
+        <div class="hero-img-wrapper">
+          <img src="assets/moh_kaya_classic.png" alt="Moh Kaya Classic Pandan Jam Jar" class="hero-img">
+        </div>
+        <div class="hero-stamp">
+          <span class="hero-stamp-text">Double Boiled<br><strong>10 HOURS</strong><br>Slow-cooked</span>
+          <div class="hero-stamp-center"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Heritage Story Section --- -->
+  <section class="heritage" id="heritage">
+    <div class="container heritage-grid">
+      <div class="heritage-visual reveal">
+        <img src="assets/moh_kaya_toast_spread.png" alt="Fresh toasted shokupan with pandan jam" class="heritage-img">
+        <div class="heritage-overlay">
+          <h3 class="heritage-overlay-title font-serif">100% Traditional Recipe</h3>
+          <p class="heritage-overlay-text">Passed down through generations, cooked in small batches to preserve peak aroma.</p>
+        </div>
+      </div>
+      
+      <div class="heritage-content reveal reveal-delay-1">
+        <span class="section-label">Our Craft</span>
+        <h2 class="section-title">The Sweet Ritual of Slow Living</h2>
+        <p class="heritage-desc">
+          Originating from the traditional coffee houses (Kopitiams) of Singapore and Malaysia, Kaya Jam is more than a spread—it's a morning ritual. At Moh Kaya, we meticulously double-boil our jam over a low ember to achieve a velvety caramelization that cannot be replicated by modern machines.
+        </p>
+        
+        <div class="heritage-features">
+          <div class="heritage-feat-card">
+            <div class="heritage-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h4 class="heritage-feat-title">10-Hour Process</h4>
+            <p class="heritage-feat-desc">Double-boiled constantly to develop rich, complex layers of aroma and custard texture.</p>
+          </div>
+          
+          <div class="heritage-feat-card">
+            <div class="heritage-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h4 class="heritage-feat-title">Organic & Sourced</h4>
+            <p class="heritage-feat-desc">Using cold-pressed pandan leaf juice, premium coconut cream, and pasture-raised eggs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Interactive Ingredient Spotlight --- -->
+  <section class="ingredients-section" id="ingredients">
+    <div class="container">
+      <div class="section-intro reveal">
+        <span class="section-label">Pure Ingredients</span>
+        <h2 class="section-title">Crafted with Pure Ingredients, Nothing Else.</h2>
+        <p>Hover or click on our core ingredients below to see how they form the luxury flavour profile of Moh Kaya.</p>
+      </div>
+      
+      <div class="ingredients-grid">
+        <div class="ingredients-list reveal">
+          
+          <div class="ing-card active" data-ing="coconut">
+            <div class="ing-card-header">
+              <div class="ing-title-wrapper">
+                <span class="ing-num">01</span>
+                <h3 class="ing-title">Premium Creamy Coconut Milk</h3>
+              </div>
+              <div class="ing-indicator"></div>
+            </div>
+            <p class="ing-desc">Sourced from fresh old coconuts to provide a rich, dairy-free fat content that gives Kaya its signature silky structure.</p>
+          </div>
+          
+          <div class="ing-card" data-ing="eggs">
+            <div class="ing-card-header">
+              <div class="ing-title-wrapper">
+                <span class="ing-num">02</span>
+                <h3 class="ing-title">Pasture-Raised Organic Eggs</h3>
+              </div>
+              <div class="ing-indicator"></div>
+            </div>
+            <p class="ing-desc">Whisked gently and cooked slowly to form a rich custard body, giving the jam its golden thickness and protein-rich nutrition.</p>
+          </div>
+          
+          <div class="ing-card" data-ing="pandan">
+            <div class="ing-card-header">
+              <div class="ing-title-wrapper">
+                <span class="ing-num">03</span>
+                <h3 class="ing-title">Fresh Cold-Pressed Pandan Juice</h3>
+              </div>
+              <div class="ing-indicator"></div>
+            </div>
+            <p class="ing-desc">Known as the 'vanilla of the East', organic pandan leaves are hand-crushed to infuse a delicate floral jasmine note.</p>
+          </div>
+          
+          <div class="ing-card" data-ing="sugar">
+            <div class="ing-card-header">
+              <div class="ing-title-wrapper">
+                <span class="ing-num">04</span>
+                <h3 class="ing-title">Caramelized Organic Sugar</h3>
+              </div>
+              <div class="ing-indicator"></div>
+            </div>
+            <p class="ing-desc">Slow-caramelized at precise temperatures to round out the floral pandan notes with a rich, buttery sugar crust essence.</p>
+          </div>
+          
+        </div>
+        
+        <!-- Interactive Canvas display -->
+        <div class="ingredients-visual-canvas reveal reveal-delay-1" id="ing-canvas">
+          <div class="canvas-bg-decor"></div>
+          
+          <!-- Content coconut -->
+          <div class="canvas-content active" id="canvas-coconut">
+            <div class="canvas-icon-wrapper">
+              <svg class="canvas-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="M12 6a6 6 0 0 0-6 6M12 2v4M2 12h4"/>
+              </svg>
+            </div>
+            <h3 class="canvas-title">Fresh Coconuts</h3>
+            <p class="canvas-story">Harvested at dawn, our coconut cream is pressed immediately to ensure a high-emulsion profile. This prevents oil separation during the slow double-boiled cook, keeping the jam smooth as silk.</p>
+            <span class="canvas-tag">Cold-Pressed Cream</span>
+          </div>
+
+          <!-- Content eggs -->
+          <div class="canvas-content" id="canvas-eggs">
+            <div class="canvas-icon-wrapper">
+              <svg class="canvas-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2C7.5 2 4 7 4 12c0 4.5 3.5 10 8 10s8-5.5 8-10c0-5-3.5-10-8-10z"/>
+                <path d="M12 18a4 4 0 0 0 0-8M12 6v4"/>
+              </svg>
+            </div>
+            <h3 class="canvas-title">Organic Eggs</h3>
+            <p class="canvas-story">We source exclusively from heritage pasture-raised hens. The vibrant golden yolks give our Kaya jam its natural custard thickness and rich buttery finish without artificial thickeners.</p>
+            <span class="canvas-tag">High- Custard Grade</span>
+          </div>
+
+          <!-- Content pandan -->
+          <div class="canvas-content" id="canvas-pandan">
+            <div class="canvas-icon-wrapper">
+              <svg class="canvas-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M2 22s8-4 10-10C14 6 22 2 22 2s-4 8-10 10c-6 2-10 10-10 10z"/>
+                <path d="M9 15L22 2"/>
+              </svg>
+            </div>
+            <h3 class="canvas-title">Fragrant Pandan</h3>
+            <p class="canvas-story">Our pandan leaves are hand-cleansed and juiced within two hours of harvest. This lock-in capture ensures that the highly volatile, fresh grassy-jasmine aromatics fuse beautifully into the jam.</p>
+            <span class="canvas-tag">Natural Aroma</span>
+          </div>
+
+          <!-- Content sugar -->
+          <div class="canvas-content" id="canvas-sugar">
+            <div class="canvas-icon-wrapper">
+              <svg class="canvas-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </div>
+            <h3 class="canvas-title">Precise Caramelization</h3>
+            <p class="canvas-story">Our sugar is slowly heated in small copper pots until it forms a deep golden mahogany hue. This adds beautiful depth, rounding off the floral sweet tones with a nutty, caramelized finish.</p>
+            <span class="canvas-tag">Copper-Pot Finished</span>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- "The Perfect Toast" Spreader Simulator --- -->
+  <section class="toast-spreader-section" id="toast-game">
+    <div class="container toast-grid">
+      <div class="toast-content reveal">
+        <span class="section-label">Interactive Experience</span>
+        <h2 class="section-title">The Art of the Perfect Toast</h2>
+        <p style="margin-bottom: 24px;">
+          Traditional Kaya Toast is a simple harmony: crunchy toasted bread, a thick velvet layer of Kaya Jam, and a cold slab of rich salted butter.
+        </p>
+        <p style="margin-bottom: 30px;">
+          Try our **Toast Simulator**: 
+          1. Spread the rich, vibrant emerald Kaya Jam across the hot toast using your cursor.
+          2. Drag the premium slab of cold butter from the top right box and drop it onto the center.
+          Unlock a special artisanal discount code once completed!
+        </p>
+        
+        <div style="display: flex; gap: 24px;">
+          <div style="display: flex; flex-direction: column;">
+            <span style="font-weight: 800; font-size: 1.5rem; color: var(--color-emerald);">100k+</span>
+            <span style="font-size: 0.85rem; color: var(--color-text-light);">Toasts Shared</span>
+          </div>
+          <div style="border-left: 1px solid rgba(13, 58, 38, 0.1); padding-left: 24px; display: flex; flex-direction: column;">
+            <span style="font-weight: 800; font-size: 1.5rem; color: var(--color-emerald);">4.9 ★</span>
+            <span style="font-size: 0.85rem; color: var(--color-text-light);">Toast Rating</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Interactive Toast Game Widget -->
+      <div class="toast-widget reveal reveal-delay-1" id="toast-spreader-widget">
+        <div class="toast-widget-header">
+          <h3 class="toast-widget-title">Moh Kaya Spreader Studio</h3>
+          <span class="toast-step-indicator" id="toast-step-label">Step 1: Spread the Kaya Jam</span>
+        </div>
+        
+        <div class="toast-canvas-area" id="toast-canvas">
+          <!-- The draggable/droppable Butter Box source -->
+          <div class="butter-source-box" id="butter-source" draggable="true" style="display: none;">
+            <div class="butter-source-mini"></div>
+          </div>
+          
+          <!-- Instructions overlay -->
+          <div class="toast-instruction-overlay" id="toast-instructions">
+            <svg style="width: 16px; height: 16px;" viewBox="0 0 24 24">
+              <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,6V12L15.2,14.5L16,13.3L12.5,11.2V6H11Z"/>
+            </svg>
+            <span id="instruction-text">Hover over toast to spread the Kaya!</span>
+          </div>
+          
+          <!-- Interactive Toast base -->
+          <div class="spreader-toast-base" id="toast-base">
+            <!-- Toast clean image base -->
+            <img src="assets/moh_kaya_toast_spread.png" alt="Toasted shokupan toast" class="toast-image" style="filter: grayscale(0.75) sepia(0.2) brightness(0.9);">
+            
+            <!-- Jam overlay layer -->
+            <div class="toast-jam-layer" id="jam-overlay"></div>
+            
+            <!-- Placed Butter Slab -->
+            <div class="toast-butter-slice" id="placed-butter"></div>
+          </div>
+          
+          <!-- Animated Silver Knife Cursor Follower -->
+          <div class="spreader-knife" id="knife-cursor">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M42 6C42 6 36 12 30 18C24 24 16 28 10 32C4 36 6 42 6 42C6 42 12 44 16 38C20 32 24 24 30 18L42 6Z" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="2"/>
+              <path d="M6 42C6 42 8 36 14 36C20 36 22 42 22 42" stroke="#4B5563" stroke-width="2"/>
+              <circle cx="10" cy="38" r="1.5" fill="#374151"/>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="toast-widget-footer">
+          <button class="toast-reset-btn" id="toast-reset">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 4v6h-6M1 20v-6h6M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+            </svg>
+            Reset Toast
+          </button>
+          <span style="font-size: 0.8rem; color: var(--color-text-light);">Unlock: <strong>10% Off</strong></span>
+        </div>
+
+        <!-- Success Modal (Moved here to cover the entire 500px widget height proportionally) -->
+        <div class="toast-success-overlay" id="success-overlay">
+          <div class="toast-success-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h3 class="toast-success-title">Delicious Masterpiece!</h3>
+          <p class="toast-success-desc">You've unlocked the ultimate Kopitiam formula. Use code below at checkout for 10% off:</p>
+          <div class="toast-promo-code">KAYALOVE10</div>
+          <button class="luxury-btn primary" id="toast-success-btn">Claim Discount & Shop</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Flavor Selector & Product Showcase --- -->
+  <section class="showcase-section" id="showcase">
+    <div class="container showcase-grid">
+      
+      <!-- Interactive Stage display -->
+      <div class="product-visual-stage reveal">
+        <div class="product-image-container">
+          <div class="product-stage-bg classic" id="product-stage-bg"></div>
+          <img src="assets/moh_kaya_classic.png" alt="Pandan Kaya Jam" class="product-stage-img" id="product-stage-img">
+        </div>
+      </div>
+      
+      <!-- Configurator Panel -->
+      <div class="product-config-details reveal reveal-delay-1">
+        <div class="product-badge-premium">⭐ Best Seller</div>
+        <h2 class="product-main-title" id="product-title">Pandan Kaya Jam</h2>
+        
+        <div class="product-main-price-row">
+          <span class="product-main-price" id="product-price">₹600.00</span>
+          <span class="product-main-compare-price" id="product-compare-price">₹700.00</span>
+        </div>
+        
+        <p class="product-main-desc" id="product-description">
+          Our signature recipe. Silky-smooth coconut custard infused with fresh fragrant cold-pressed pandan leaf extract. Fragrant, floral, and deeply satisfying. Perfect on crisp toast with salted butter.
+        </p>
+        
+        <!-- Flavor selection buttons -->
+        <div class="config-group">
+          <span class="config-label">Select Flavor Variety</span>
+          <div class="flavor-buttons-grid">
+            <button class="flavor-select-btn active" data-flavor="pandan">
+              <span class="flavor-btn-title">Pandan Kaya</span>
+              <span class="flavor-btn-tag">Traditional & Fragrant</span>
+            </button>
+            
+            <button class="flavor-select-btn" data-flavor="mango">
+              <span class="flavor-btn-title">Mango Dessert</span>
+              <span class="flavor-btn-tag">Alphonso Sweetness</span>
+            </button>
+            
+            <button class="flavor-select-btn" data-flavor="saffron">
+              <span class="flavor-btn-title">Saffron Kaya</span>
+              <span class="flavor-btn-tag">Kashmiri Delicacy</span>
+            </button>
+
+            <button class="flavor-select-btn" data-flavor="cardamom">
+              <span class="flavor-btn-title">Cardamom Kaya</span>
+              <span class="flavor-btn-tag">Aromatic & Warm</span>
+            </button>
+
+            <button class="flavor-select-btn" data-flavor="caramel">
+              <span class="flavor-btn-title">Caramel Kaya</span>
+              <span class="flavor-btn-tag">Rich & Buttery</span>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Interactive Bundle Tier Builder -->
+        <div class="bundle-box">
+          <div class="bundle-header">
+            <h3 class="bundle-title">Signature Heritage Bundle Builder</h3>
+            <span class="bundle-discount-pill" id="bundle-discount-tag">Save 20%</span>
+          </div>
+          <p style="font-size: 0.85rem; margin-bottom: 16px;">Customize your dynamic artisanal bundle. Select 3 or more jars to instantly unlock 20% off your entire spread order!</p>
+          
+          <!-- Selectors row -->
+          <div class="bundle-selector-row">
+            <div class="bundle-flavor-info">
+              <span class="bundle-flavor-name">Pandan Kaya Jam (200g)</span>
+              <span style="font-size: 0.8rem; color: var(--color-text-light);">₹600.00 value</span>
+            </div>
+            <div class="bundle-qty-controls">
+              <button class="qty-btn minus" data-target="pandan-qty">−</button>
+              <span class="qty-val" id="pandan-qty">1</span>
+              <button class="qty-btn plus" data-target="pandan-qty">+</button>
+            </div>
+          </div>
+
+          <div class="bundle-selector-row">
+            <div class="bundle-flavor-info">
+              <span class="bundle-flavor-name">Mango Dessert Kaya Jam (200g)</span>
+              <span style="font-size: 0.8rem; color: var(--color-text-light);">₹750.00 value</span>
+            </div>
+            <div class="bundle-qty-controls">
+              <button class="qty-btn minus" data-target="mango-qty">−</button>
+              <span class="qty-val" id="mango-qty">1</span>
+              <button class="qty-btn plus" data-target="mango-qty">+</button>
+            </div>
+          </div>
+
+          <div class="bundle-selector-row">
+            <div class="bundle-flavor-info">
+              <span class="bundle-flavor-name">Saffron Kaya Jam (200g)</span>
+              <span style="font-size: 0.8rem; color: var(--color-text-light);">₹750.00 value</span>
+            </div>
+            <div class="bundle-qty-controls">
+              <button class="qty-btn minus" data-target="saffron-qty">−</button>
+              <span class="qty-val" id="saffron-qty">1</span>
+              <button class="qty-btn plus" data-target="saffron-qty">+</button>
+            </div>
+          </div>
+
+          <div class="bundle-selector-row">
+            <div class="bundle-flavor-info">
+              <span class="bundle-flavor-name">Cardamom Kaya Jam (200g)</span>
+              <span style="font-size: 0.8rem; color: var(--color-text-light);">₹450.00 value</span>
+            </div>
+            <div class="bundle-qty-controls">
+              <button class="qty-btn minus" data-target="cardamom-qty">−</button>
+              <span class="qty-val" id="cardamom-qty">0</span>
+              <button class="qty-btn plus" data-target="cardamom-qty">+</button>
+            </div>
+          </div>
+
+          <div class="bundle-selector-row">
+            <div class="bundle-flavor-info">
+              <span class="bundle-flavor-name">Caramel Kaya Jam (200g)</span>
+              <span style="font-size: 0.8rem; color: var(--color-text-light);">₹550.00 value</span>
+            </div>
+            <div class="bundle-qty-controls">
+              <button class="qty-btn minus" data-target="caramel-qty">−</button>
+              <span class="qty-val" id="caramel-qty">0</span>
+              <button class="qty-btn plus" data-target="caramel-qty">+</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Submit Button Row -->
+        <div class="purchase-row">
+          <div style="display: flex; flex-direction: column;">
+            <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-light);">Grand Total</span>
+            <span style="font-size: 2rem; font-weight: 800; color: var(--color-emerald);" id="total-bundle-price">₹1,680.00</span>
+          </div>
+          <button class="luxury-btn primary cart-submit-btn" id="add-to-cart-trigger">
+            <svg viewBox="0 0 24 24">
+              <path d="M11,9H13V6H16V4H13V1H11V4H8V6H11M7,18A2,2 0 0,0 5,20A2,2 0 0,0 7,22A2,2 0 0,0 9,20A2,2 0 0,0 7,18M17,18A2,2 0 0,0 15,20A2,2 0 0,0 17,22A2,2 0 0,0 19,20A2,2 0 0,0 17,18M7.2,14.63L7.23,14.5L19.3,12.33C20.07,12.2 20.65,11.55 20.65,10.75V6.3L8.85,6.3L7.96,4.4L4.27,4.4L1,4.4V6.3H3L6.6,13.9L5.25,16.3C5.1,16.6 5,16.96 5,17.33A2,2 0 0,0 7,19.3H19V17.4H7.42C7.29,17.4 7.18,17.3 7.18,17.15L7.2,17L8.1,15.4H15.55C16.3,15.4 16.96,15 17.3,14.4L20.88,7.9C21,7.7 21,7.5 21,7.3A0.7,0.7 0 0,0 20.3,6.6H7.1"></path>
+            </svg>
+            Add Bundle To Cart
+          </button>
+        </div>
+        
+        <div class="payment-trust-badges">
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24">
+              <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,7V13H13V7H11M11,15V17H13V15H11Z"/>
+            </svg>
+            Free Standard Shipping
+          </div>
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24">
+              <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,7V13H13V7H11M11,15V17H13V15H11Z"/>
+            </svg>
+            100% Satisfaction Guarantee
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- --- Premium Gifting Section --- -->
+  <section class="gifting-section" id="gifting">
+    <div class="container gifting-grid">
+      
+      <!-- Gifting Details & Customizer Form -->
+      <div class="gifting-form reveal">
+        <span class="section-label">Luxury Gifting</span>
+        <h2 class="section-title" style="font-size: clamp(2rem, 3.5vw, 2.6rem); margin-bottom: 16px;">Make It Extra Special</h2>
+        <p style="margin-bottom: 30px; font-size: 0.95rem;">
+          Send the sweet legacy of slow living to your loved ones. We wrap each premium jar in fine linen, stamp the lid with a custom gold wax seal, and tie the box with organic silk ribbon. 
+        </p>
+
+        <!-- Recipient input -->
+        <div class="gift-input-group">
+          <label class="gift-label" for="gift-recipient-input">Recipient Name</label>
+          <input type="text" class="gift-text-input" id="gift-recipient-input" placeholder="e.g. Grandma Rose" value="My Dearest Friend" maxlength="32">
+        </div>
+
+        <!-- Silk Ribbon selector swatches -->
+        <div class="gift-input-group">
+          <label class="gift-label">Silk Ribbon & Seal Color</label>
+          <div class="ribbon-swatches-row">
+            <button class="ribbon-swatch-btn red active" data-color="red" aria-label="Crimson Red Ribbon"></button>
+            <button class="ribbon-swatch-btn gold" data-color="gold" aria-label="Royal Gold Ribbon"></button>
+            <button class="ribbon-swatch-btn pandan" data-color="pandan" aria-label="Emerald Pandan Ribbon"></button>
+          </div>
+        </div>
+
+        <!-- Customized Calligraphy Message text area -->
+        <div class="gift-input-group">
+          <label class="gift-label" for="gift-message-input">Custom Handwritten Message</label>
+          <textarea class="gift-text-input gift-text-area" id="gift-message-input" placeholder="Type a warm letter..." maxlength="180">Hope this premium, slow-cooked Pandan Jam brings warm smiles and sweet Southeast Asian memories to your morning rituals!</textarea>
+        </div>
+
+        <!-- Add Wrapping Action button -->
+        <button class="luxury-btn primary" id="add-gift-wrap-btn">
+          Add Luxury Gift Wrap
+          <span class="gift-wrap-price-badge">+ ₹150.00</span>
+        </button>
+      </div>
+
+      <!-- Real-time Live Interactive Mockup Card -->
+      <div class="gift-preview-stage reveal reveal-delay-1">
+        <div class="gift-box-mockup" id="gift-box">
+          <!-- Colored Ribbon Graphics Overlay -->
+          <div class="gift-ribbon-bar gift-ribbon-vertical red" id="ribbon-preview-v"></div>
+          <div class="gift-ribbon-bar gift-ribbon-horizontal red" id="ribbon-preview-h"></div>
+          
+          <!-- Golden/Red Wax Seal Stamp in the center -->
+          <div class="gift-wax-seal red" id="wax-seal-preview" title="Moh Kaya Custom Stamp"></div>
+          
+          <!-- Handwritten Cursive Letter Paper Sheet -->
+          <div class="gift-card-paper">
+            <div class="gift-card-header">
+              <span class="gift-card-logo">Moh Kaya</span>
+              <span class="gift-card-badge">Calligraphy Note</span>
+            </div>
+            <div class="gift-card-calligraphy" id="preview-message">
+              Hope this premium, slow-cooked Pandan Jam brings warm smiles and sweet Southeast Asian memories to your morning rituals!
+            </div>
+            <div class="gift-card-footer">
+              <span class="gift-card-recipient" id="preview-recipient">For: My Dearest Friend</span>
+              <span class="gift-card-stamp">Heritage Seal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- Social Proof / Reviews --- -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-intro reveal">
+        <span class="section-label">Verified Love</span>
+        <h2 class="section-title">Word from the Toast Lovers</h2>
+        <p>Read honest reviews from our community of breakfast enthusiasts and Michelin chefs alike.</p>
+      </div>
+      
+      <div class="reviews-grid">
+        
+        <div class="review-card reveal">
+          <div class="stars-row">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+          </div>
+          <p class="review-quote">
+            "I haven't tasted Kaya this authentic since my childhood visits to the kopitiams in Penang. The pandan aroma is incredibly clean, and the texture is perfect."
+          </p>
+          <div class="review-author-row">
+            <div class="author-avatar-initial">S</div>
+            <div class="author-info">
+              <span class="author-name">Sarah Lim</span>
+              <span class="verified-badge">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M11,16.5L18,9.5L16.58,8.08L11,13.67L7.92,10.59L6.5,12L11,16.5Z"/></svg>
+                Verified Buyer
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal reveal-delay-1">
+          <div class="stars-row">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+          </div>
+          <p class="review-quote">
+            "The Golden Caramel flavor is a revelation. It adds a nutty, rich dimension to the classic coconut base. We now serve this alongside our pain au chocolat at the bakery!"
+          </p>
+          <div class="review-author-row">
+            <div class="author-avatar-initial">M</div>
+            <div class="author-info">
+              <span class="author-name">Chef Marcus Wong</span>
+              <span class="verified-badge">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M11,16.5L18,9.5L16.58,8.08L11,13.67L7.92,10.59L6.5,12L11,16.5Z"/></svg>
+                Artisanal Baker
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal reveal-delay-2">
+          <div class="stars-row">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+          </div>
+          <p class="review-quote">
+            "The Fleur de Sel has the most intriguing sweet-salty complexity. It cuts through the heavy coconut fat perfectly. Easily the most premium spread in our pantry."
+          </p>
+          <div class="review-author-row">
+            <div class="author-avatar-initial">J</div>
+            <div class="author-info">
+              <span class="author-name">Jonah & Chloe</span>
+              <span class="verified-badge">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M11,16.5L18,9.5L16.58,8.08L11,13.67L7.92,10.59L6.5,12L11,16.5Z"/></svg>
+                Verified Buyer
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Add-to-cart Toast Success Banner --- -->
+  <div class="toast-cart-notification" id="cart-notification">
+    <div class="toast-cart-icon">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="22 4 12 14.01 9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="toast-cart-details">
+      <span class="toast-cart-msg">Added to cart successfully!</span>
+      <span class="toast-cart-sub" id="cart-notification-sub">Heritage Trio Bundle (3 Jars)</span>
+    </div>
+  </div>
+
+  <!-- --- Footer --- -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo" style="display: inline-block; margin-bottom: 12px;">
+          <img src="assets/brand_logo.png" alt="Moh Kaya Logo" style="height: 60px; width: auto; object-fit: contain;">
+        </a>
+        <p class="footer-brand-desc">
+          Crafting the finest organic, double-boiled Kaya Jam inside sustainable copper pots. Sourced ethically from Southeast Asian family farms.
+        </p>
+      </div>
+      
+      <div>
+        <h4 class="footer-title">Products</h4>
+        <ul class="footer-links">
+          <li><a href="#showcase">Classic Pandan</a></li>
+          <li><a href="#showcase">Golden Caramel</a></li>
+          <li><a href="#showcase">Fleur de Sel</a></li>
+          <li><a href="#showcase">Heritage Trio Bundle</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Heritage</h4>
+        <ul class="footer-links">
+          <li><a href="#heritage">Our Story</a></li>
+          <li><a href="#ingredients">Our Sourcing</a></li>
+          <li><a href="#heritage">The 10-Hour Ritual</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Help</h4>
+        <ul class="footer-links">
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Store Locator</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Moh Kaya (mohkaya.com). All rights reserved.</p>
+      <p>Artisanal Spread Crafted with Heritage & Passion.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,795 @@
+{% comment %}
+  Moh Kaya Flagship Showcase Custom Section
+  Compatible with Shopify Online Store 2.0 (Dawn, etc.)
+  Place this file inside your Shopify Theme's /sections folder as `moh-kaya-showcase.liquid`
+{% endcomment %}
+
+{{ 'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap' | stylesheet_tag }}
+
+{% style %}
+  :root {
+    --color-emerald: {{ section.settings.color_emerald }};
+    --color-emerald-light: {{ section.settings.color_emerald | color_lighten: 10 }};
+    --color-cream: {{ section.settings.color_cream }};
+    --color-cream-dark: {{ section.settings.color_cream | color_darken: 5 }};
+    --color-caramel: {{ section.settings.color_caramel }};
+    --color-caramel-light: {{ section.settings.color_caramel | color_lighten: 10 }};
+    --color-sage: {{ section.settings.color_sage }};
+    --color-sage-light: #B4C6B9;
+    --color-charcoal: #1C1C1C;
+    --color-gold: #D4AF37;
+    --color-white: #FFFFFF;
+    --color-text-body: #333333;
+    --color-text-light: #666666;
+    
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    
+    --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-premium: 0 20px 40px rgba(13, 58, 38, 0.05);
+    --shadow-premium-hover: 0 30px 60px rgba(13, 58, 38, 0.1);
+    --border-premium: 1px solid rgba(13, 58, 38, 0.08);
+  }
+
+  .moh-section {
+    background-color: var(--color-cream);
+    color: var(--color-text-body);
+    font-family: var(--font-sans);
+    padding: 100px 0;
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  .moh-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .moh-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  @media (max-width: 992px) {
+    .moh-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+      text-align: center;
+    }
+  }
+
+  .moh-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(13, 58, 38, 0.05);
+    border: var(--border-premium);
+    padding: 8px 18px;
+    border-radius: 50px;
+    color: var(--color-emerald);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+    animation: moh-float 4s ease-in-out infinite;
+    width: fit-content;
+  }
+
+  @media (max-width: 992px) {
+    .moh-badge {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  .moh-badge svg {
+    fill: var(--color-caramel);
+    width: 14px;
+    height: 14px;
+  }
+
+  .moh-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--color-emerald);
+    line-height: 1.15;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+
+  .moh-title span {
+    color: var(--color-caramel);
+    font-style: italic;
+    font-weight: 500;
+  }
+
+  .moh-desc {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    margin-bottom: 40px;
+    max-width: 550px;
+  }
+
+  @media (max-width: 992px) {
+    .moh-desc {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  .moh-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .moh-img-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    z-index: 2;
+    transition: var(--transition-smooth);
+  }
+
+  .moh-img-wrapper:hover {
+    transform: scale(1.03) rotate(1deg);
+  }
+
+  .moh-img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 30px 50px rgba(13, 58, 38, 0.15));
+  }
+
+  .moh-halo {
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--color-emerald) 0%, transparent 60%);
+    opacity: 0.12;
+    z-index: 1;
+    animation: moh-pulse 8s ease-in-out infinite;
+  }
+
+  .moh-btns {
+    display: flex;
+    gap: 16px;
+  }
+
+  @media (max-width: 992px) {
+    .moh-btns {
+      justify-content: center;
+    }
+  }
+
+  .moh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 36px;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    border: none;
+    text-decoration: none;
+  }
+
+  .moh-btn.primary {
+    background-color: var(--color-emerald);
+    color: var(--color-cream);
+    box-shadow: 0 10px 25px rgba(13, 58, 38, 0.15);
+  }
+
+  .moh-btn.primary:hover {
+    background-color: var(--color-emerald-light);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(13, 58, 38, 0.25);
+  }
+
+  .moh-btn.secondary {
+    background-color: transparent;
+    color: var(--color-emerald);
+    border: 2px solid var(--color-emerald);
+  }
+
+  .moh-btn.secondary:hover {
+    background-color: var(--color-emerald);
+    color: var(--color-cream);
+    transform: translateY(-3px);
+  }
+
+  /* Bundle Builder Styles inside Shopify Section */
+  .moh-bundle-wrapper {
+    margin-top: 60px;
+    background: var(--color-white);
+    border: var(--border-premium);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: var(--shadow-premium);
+  }
+
+  .moh-bundle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(13, 58, 38, 0.08);
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .moh-bundle-title {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    color: var(--color-emerald);
+    font-weight: 700;
+  }
+
+  .moh-bundle-discount {
+    background-color: #E2F0E7;
+    color: #1A5C37;
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .moh-product-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px dashed rgba(13, 58, 38, 0.08);
+  }
+
+  .moh-product-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .moh-prod-details {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .moh-prod-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: var(--color-cream);
+    border-radius: 12px;
+    border: var(--border-premium);
+  }
+
+  .moh-prod-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .moh-prod-title {
+    font-weight: 700;
+    color: var(--color-emerald);
+    font-size: 1.05rem;
+  }
+
+  .moh-prod-price {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+  }
+
+  .moh-qty-selector {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(13, 58, 38, 0.15);
+    border-radius: 40px;
+    overflow: hidden;
+    background-color: var(--color-cream);
+  }
+
+  .moh-qty-btn {
+    background: none;
+    border: none;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: var(--color-emerald);
+    transition: var(--transition-fast);
+  }
+
+  .moh-qty-btn:hover {
+    background-color: rgba(13, 58, 38, 0.05);
+    color: var(--color-caramel);
+  }
+
+  .moh-qty-val {
+    width: 36px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .moh-checkout-bar {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(13, 58, 38, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  @media (max-width: 768px) {
+    .moh-checkout-bar {
+      flex-direction: column;
+      gap: 24px;
+      text-align: center;
+    }
+  }
+
+  .moh-total-price {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--color-emerald);
+    font-family: var(--font-sans);
+  }
+
+  @keyframes moh-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  @keyframes moh-pulse {
+    0%, 100% { transform: scale(1); opacity: 0.12; }
+    50% { transform: scale(1.05); opacity: 0.18; }
+  }
+{% endstyle %}
+
+<section class="moh-section" id="moh-showcase-{{ section.id }}">
+  <div class="moh-container">
+    <div class="moh-grid">
+      
+      <!-- Copy Info column -->
+      <div class="moh-info-col">
+        {% if section.settings.badge != blank %}
+          <div class="moh-badge">
+            <svg viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            {{ section.settings.badge }}
+          </div>
+        {% endif %}
+        
+        <h2 class="moh-title">{{ section.settings.title }}</h2>
+        <div class="moh-desc">{{ section.settings.description }}</div>
+        
+        <div class="moh-btns">
+          <a href="#bundle-builder-anchor" class="moh-btn primary">{{ section.settings.btn_1_text }}</a>
+          {% if section.settings.btn_2_text != blank %}
+            <a href="{{ section.settings.btn_2_link }}" class="moh-btn secondary">{{ section.settings.btn_2_text }}</a>
+          {% endif %}
+        </div>
+      </div>
+      
+      <!-- Image column -->
+      <div class="moh-visual">
+        <div class="moh-halo"></div>
+        <div class="moh-img-wrapper">
+          {% if section.settings.featured_image != blank %}
+            <img src="{{ section.settings.featured_image | image_url: width: 800 }}" alt="{{ section.settings.title | escape }}" class="moh-img" loading="lazy">
+          {% else %}
+            {% comment %} Pre-loaded premium mock graphic asset placeholder if image is empty {% endcomment %}
+            <img src="https://mohkaya.com/cdn/shop/files/classic_pandan_mock.png" onerror="this.src='https://cdn.shopify.com/s/files/1/0533/2089/files/placeholder-images-product-1_large.png'" alt="Moh Kaya Classic" class="moh-img">
+          {% endif %}
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- Dynamic Bundle Builder Drawer -->
+    <div class="moh-bundle-wrapper" id="bundle-builder-anchor">
+      <div class="moh-bundle-header">
+        <h3 class="moh-bundle-title">{{ section.settings.bundle_title }}</h3>
+        <span class="moh-bundle-discount" id="bundle-disc-tag-{{ section.id }}">{{ section.settings.bundle_tag }}</span>
+      </div>
+      
+      <p style="font-size: 0.9rem; margin-bottom: 24px; color: var(--color-text-light);">
+        {{ section.settings.bundle_description }}
+      </p>
+
+      <div class="moh-products-grid">
+        {% comment %} Product 1 row {% endcomment %}
+        {% if section.settings.product_1 != blank %}
+          {% assign prod1 = all_products[section.settings.product_1] %}
+          <div class="moh-product-row" data-variant-id="{{ prod1.first_available_variant.id }}" data-price="{{ prod1.price }}">
+            <div class="moh-prod-details">
+              <img src="{{ prod1.featured_image | image_url: width: 120 }}" alt="{{ prod1.title }}" class="moh-prod-thumb" loading="lazy">
+              <div class="moh-prod-info">
+                <span class="moh-prod-title">{{ prod1.title }}</span>
+                <span class="moh-prod-price">{{ prod1.price | money }}</span>
+              </div>
+            </div>
+            <div class="moh-qty-selector">
+              <button class="moh-qty-btn section-minus" data-id="p1-qty-{{ section.id }}">−</button>
+              <span class="moh-qty-val" id="p1-qty-{{ section.id }}">1</span>
+              <button class="moh-qty-btn section-plus" data-id="p1-qty-{{ section.id }}">+</button>
+            </div>
+          </div>
+        {% endif %}
+
+        {% comment %} Product 2 row {% endcomment %}
+        {% if section.settings.product_2 != blank %}
+          {% assign prod2 = all_products[section.settings.product_2] %}
+          <div class="moh-product-row" data-variant-id="{{ prod2.first_available_variant.id }}" data-price="{{ prod2.price }}">
+            <div class="moh-prod-details">
+              <img src="{{ prod2.featured_image | image_url: width: 120 }}" alt="{{ prod2.title }}" class="moh-prod-thumb" loading="lazy">
+              <div class="moh-prod-info">
+                <span class="moh-prod-title">{{ prod2.title }}</span>
+                <span class="moh-prod-price">{{ prod2.price | money }}</span>
+              </div>
+            </div>
+            <div class="moh-qty-selector">
+              <button class="moh-qty-btn section-minus" data-id="p2-qty-{{ section.id }}">−</button>
+              <span class="moh-qty-val" id="p2-qty-{{ section.id }}">1</span>
+              <button class="moh-qty-btn section-plus" data-id="p2-qty-{{ section.id }}">+</button>
+            </div>
+          </div>
+        {% endif %}
+
+        {% comment %} Product 3 row {% endcomment %}
+        {% if section.settings.product_3 != blank %}
+          {% assign prod3 = all_products[section.settings.product_3] %}
+          <div class="moh-product-row" data-variant-id="{{ prod3.first_available_variant.id }}" data-price="{{ prod3.price }}">
+            <div class="moh-prod-details">
+              <img src="{{ prod3.featured_image | image_url: width: 120 }}" alt="{{ prod3.title }}" class="moh-prod-thumb" loading="lazy">
+              <div class="moh-prod-info">
+                <span class="moh-prod-title">{{ prod3.title }}</span>
+                <span class="moh-prod-price">{{ prod3.price | money }}</span>
+              </div>
+            </div>
+            <div class="moh-qty-selector">
+              <button class="moh-qty-btn section-minus" data-id="p3-qty-{{ section.id }}">−</button>
+              <span class="moh-qty-val" id="p3-qty-{{ section.id }}">1</span>
+              <button class="moh-qty-btn section-plus" data-id="p3-qty-{{ section.id }}">+</button>
+            </div>
+          </div>
+        {% endif %}
+
+        {% comment %} Product 4 row {% endcomment %}
+        {% if section.settings.product_4 != blank %}
+          {% assign prod4 = all_products[section.settings.product_4] %}
+          <div class="moh-product-row" data-variant-id="{{ prod4.first_available_variant.id }}" data-price="{{ prod4.price }}">
+            <div class="moh-prod-details">
+              <img src="{{ prod4.featured_image | image_url: width: 120 }}" alt="{{ prod4.title }}" class="moh-prod-thumb" loading="lazy">
+              <div class="moh-prod-info">
+                <span class="moh-prod-title">{{ prod4.title }}</span>
+                <span class="moh-prod-price">{{ prod4.price | money }}</span>
+              </div>
+            </div>
+            <div class="moh-qty-selector">
+              <button class="moh-qty-btn section-minus" data-id="p4-qty-{{ section.id }}">−</button>
+              <span class="moh-qty-val" id="p4-qty-{{ section.id }}">0</span>
+              <button class="moh-qty-btn section-plus" data-id="p4-qty-{{ section.id }}">+</button>
+            </div>
+          </div>
+        {% endif %}
+
+        {% comment %} Product 5 row {% endcomment %}
+        {% if section.settings.product_5 != blank %}
+          {% assign prod5 = all_products[section.settings.product_5] %}
+          <div class="moh-product-row" data-variant-id="{{ prod5.first_available_variant.id }}" data-price="{{ prod5.price }}">
+            <div class="moh-prod-details">
+              <img src="{{ prod5.featured_image | image_url: width: 120 }}" alt="{{ prod5.title }}" class="moh-prod-thumb" loading="lazy">
+              <div class="moh-prod-info">
+                <span class="moh-prod-title">{{ prod5.title }}</span>
+                <span class="moh-prod-price">{{ prod5.price | money }}</span>
+              </div>
+            </div>
+            <div class="moh-qty-selector">
+              <button class="moh-qty-btn section-minus" data-id="p5-qty-{{ section.id }}">−</button>
+              <span class="moh-qty-val" id="p5-qty-{{ section.id }}">0</span>
+              <button class="moh-qty-btn section-plus" data-id="p5-qty-{{ section.id }}">+</button>
+            </div>
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Checkout Row -->
+      <div class="moh-checkout-bar">
+        <div style="display: flex; flex-direction: column;">
+          <span style="font-size: 0.85rem; text-transform: uppercase; color: var(--color-text-light);">Bundle Total</span>
+          <span class="moh-total-price" id="moh-total-val-{{ section.id }}">$0.00</span>
+        </div>
+        <button class="moh-btn primary" id="moh-add-bundle-{{ section.id }}" style="padding: 18px 48px;">
+          Add Bundle to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% javascript %}
+  document.addEventListener('DOMContentLoaded', () => {
+    const sectionId = "{{ section.id }}";
+    const container = document.getElementById(`moh-showcase-${sectionId}`);
+    if (!container) return;
+
+    const qtySelectors = {
+      p1: document.getElementById(`p1-qty-${sectionId}`),
+      p2: document.getElementById(`p2-qty-${sectionId}`),
+      p3: document.getElementById(`p3-qty-${sectionId}`),
+      p4: document.getElementById(`p4-qty-${sectionId}`),
+      p5: document.getElementById(`p5-qty-${sectionId}`)
+    };
+
+    const totalValEl = document.getElementById(`moh-total-val-${sectionId}`);
+    const bundleTagEl = document.getElementById(`bundle-disc-tag-${sectionId}`);
+    const addBtn = document.getElementById(`moh-add-bundle-${sectionId}`);
+    const currencySymbol = "{{ cart.currency.symbol }}";
+    
+    const rows = container.querySelectorAll('.moh-product-row');
+
+    const updateTotals = () => {
+      let totalQty = 0;
+      let rawTotal = 0;
+
+      rows.forEach((row, index) => {
+        const qtyEl = qtySelectors[`p${index + 1}`];
+        if (qtyEl) {
+          const qtyVal = parseInt(qtyEl.textContent) || 0;
+          const price = parseFloat(row.getAttribute('data-price')) || 0;
+          totalQty += qtyVal;
+          rawTotal += (qtyVal * price);
+        }
+      });
+
+      let finalPriceCents = rawTotal;
+      if (totalQty >= 3) {
+        // Apply 20% discount on Heritage Bundle tier (3+ jars)
+        finalPriceCents = rawTotal * 0.8;
+        bundleTagEl.textContent = 'Save 20% (Exotic Trio Builder)';
+      } else if (totalQty === 2) {
+        // Apply 10% discount on Couple Pack (2 jars)
+        finalPriceCents = rawTotal * 0.9;
+        bundleTagEl.textContent = 'Save 10% (Couple Pack Selected)';
+      } else {
+        bundleTagEl.textContent = 'Add 3 for 20% off';
+      }
+
+      totalValEl.textContent = currencySymbol + (finalPriceCents / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    };
+
+    // Controls bindings
+    container.querySelectorAll('.moh-qty-btn.section-plus').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-id');
+        const el = document.getElementById(id);
+        if (el) {
+          let val = parseInt(el.textContent) || 0;
+          val++;
+          el.textContent = val;
+          updateTotals();
+        }
+      });
+    });
+
+    container.querySelectorAll('.moh-qty-btn.section-minus').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-id');
+        const el = document.getElementById(id);
+        if (el && (parseInt(el.textContent) || 0) > 0) {
+          let val = parseInt(el.textContent) || 0;
+          val--;
+          el.textContent = val;
+          updateTotals();
+        }
+      });
+    });
+
+    // Real AJAX Cart dispatcher for actual Shopify usage!
+    addBtn.addEventListener('click', () => {
+      const items = [];
+      
+      rows.forEach((row, index) => {
+        const variantId = row.getAttribute('data-variant-id');
+        const qtyEl = qtySelectors[`p${index + 1}`];
+        if (qtyEl) {
+          const qty = parseInt(qtyEl.textContent) || 0;
+          if (qty > 0 && variantId) {
+            items.push({
+              id: parseInt(variantId),
+              quantity: qty
+            });
+          }
+        }
+      });
+
+      if (items.length === 0) {
+        alert('Please select quantities to add!');
+        return;
+      }
+
+      addBtn.disabled = true;
+      addBtn.textContent = 'Adding to Cart...';
+
+      fetch('/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items: items })
+      })
+      .then(response => response.json())
+      .then(data => {
+        addBtn.disabled = false;
+        addBtn.textContent = 'Added Successfully!';
+        
+        // Trigger standard theme drawer refresh if theme has dynamic update events
+        document.dispatchEvent(new CustomEvent('cart:updated', {
+          detail: { cart: data }
+        }));
+
+        setTimeout(() => {
+          addBtn.textContent = 'Add Bundle to Cart';
+        }, 2000);
+      })
+      .catch(err => {
+        console.error('Cart error:', err);
+        addBtn.disabled = false;
+        addBtn.textContent = 'Error adding. Check products.';
+        setTimeout(() => {
+          addBtn.textContent = 'Add Bundle to Cart';
+        }, 3000);
+      });
+    });
+
+    updateTotals();
+  });
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "Moh Kaya Showcase",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Aesthetic Color System"
+    },
+    {
+      "type": "color",
+      "id": "color_emerald",
+      "label": "Emerald Brand Accent",
+      "default": "#0D3A26"
+    },
+    {
+      "type": "color",
+      "id": "color_cream",
+      "label": "Warm Cream Backdrop",
+      "default": "#FAF7F2"
+    },
+    {
+      "type": "color",
+      "id": "color_caramel",
+      "label": "Toasted Caramel Tone",
+      "default": "#C98B3B"
+    },
+    {
+      "type": "color",
+      "id": "color_sage",
+      "label": "Sage Highlights",
+      "default": "#4A7256"
+    },
+    {
+      "type": "header",
+      "content": "Hero Copy Settings"
+    },
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Hero Ribbon Badge",
+      "default": "Slow-cooked Double Boiled"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Hero Section Title",
+      "default": "Southeast Asia's Finest Jam"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Hero Section Description",
+      "default": "<p>Velvety custardy jam double boiled for 10 hours inside traditional copper pots. Zero artificial preservatives.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured_image",
+      "label": "Featured Focal Image"
+    },
+    {
+      "type": "text",
+      "id": "btn_1_text",
+      "label": "Primary Button Text",
+      "default": "Build Custom Trio"
+    },
+    {
+      "type": "text",
+      "id": "btn_2_text",
+      "label": "Secondary Button Text",
+      "default": "Learn Our Story"
+    },
+    {
+      "type": "url",
+      "id": "btn_2_link",
+      "label": "Secondary Button Link"
+    },
+    {
+      "type": "header",
+      "content": "Bundle Builder Settings"
+    },
+    {
+      "type": "text",
+      "id": "bundle_title",
+      "label": "Bundle Module Title",
+      "default": "Moh Kaya Custom Trio Bundle"
+    },
+    {
+      "type": "text",
+      "id": "bundle_tag",
+      "label": "Bundle Active Tag Label",
+      "default": "Save 20% (Mix and Match)"
+    },
+    {
+      "type": "text",
+      "id": "bundle_description",
+      "label": "Bundle Description",
+      "default": "Build your ultimate 3-jar premium breakfast spread bundle. Selecting 3 jars automatically calculates a 20% discount."
+    },
+    {
+      "type": "product",
+      "id": "product_1",
+      "label": "Product Flavor Slot 1 (Pandan)"
+    },
+    {
+      "type": "product",
+      "id": "product_2",
+      "label": "Product Flavor Slot 2 (Mango)"
+    },
+    {
+      "type": "product",
+      "id": "product_3",
+      "label": "Product Flavor Slot 3 (Saffron)"
+    },
+    {
+      "type": "product",
+      "id": "product_4",
+      "label": "Product Flavor Slot 4 (Cardamom)"
+    },
+    {
+      "type": "product",
+      "id": "product_5",
+      "label": "Product Flavor Slot 5 (Caramel)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Moh Kaya Showcase",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}
